@@ -15,15 +15,29 @@ public class Book {
     // BUG 1: No hay getters/setters para todos los campos
     public String getTitle() { return title; }
     public String getAuthor() { return author; }
+
     // Faltan getIsbn() y isAvailable()
-    
+    public String getIsbn() {
+        return isbn;
+    }
+
+    public boolean isAvailable() {
+        return available;
+    }
+
     public void borrow() {
-        // BUG 2: No valida si ya está prestado
+        if (!available) {
+            System.out.println("ERROR: El libro ya está prestado");
+            return;
+        }
         available = false;
     }
     
     public void returnBook() {
-        // BUG 3: No valida si ya estaba disponible
+        if (available) {
+            System.out.println("ERROR: El libro ya está disponible");
+            return;
+        }
         available = true;
     }
 }
