@@ -4,8 +4,9 @@ public class Main {
         // Creamos un nuevo manager
         NotificationManager manager = new NotificationManager();
         
-        // Probamos todas las funcionalidades
-        manager.send("email", "Bienvenido al sistema", "usuario@email.com");
+        // Ejemplos de uso
+        manager.send("email", "miau al sistema", "usuario@email.com");
+        manager.send("sms", "Tu código es 3321", "+34123456789");
         manager.send("sms", "Tu código es 1234", "+34123456789");
         manager.send("push", "Tienes un nuevo mensaje", "user_device_001");
     }
