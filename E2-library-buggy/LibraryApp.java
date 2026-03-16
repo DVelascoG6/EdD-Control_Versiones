@@ -23,6 +23,6 @@ public class LibraryApp {
         }
         
         // Listar disponibles
-        System.out.println("Libros disponibles: " + library.findAvailableBooks().size());
+        System.out.println("Libros disponibles: " + library.findAvailableBooks().size()); 
     }
 }
