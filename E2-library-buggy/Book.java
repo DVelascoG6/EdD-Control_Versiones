@@ -1,4 +1,3 @@
-// Book.java
 public class Book {
     private String title;
     private String author;
@@ -12,18 +11,20 @@ public class Book {
         this.available = true;
     }
     
-    // BUG 1: No hay getters/setters para todos los campos
     public String getTitle() { return title; }
     public String getAuthor() { return author; }
-    // Faltan getIsbn() y isAvailable()
+    public String getIsbn() { return isbn; }
+    public boolean isAvailable() { return available; }
     
     public void borrow() {
-        // BUG 2: No valida si ya está prestado
+    if (available) {
         available = false;
     }
-    
-    public void returnBook() {
-        // BUG 3: No valida si ya estaba disponible
+}
+
+public void returnBook() {
+    if (!available) {
         available = true;
     }
+}
 }
